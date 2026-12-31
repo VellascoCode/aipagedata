@@ -1,0 +1,10 @@
+# PediCerto
+
+> Public documentation
+
+## AIPageData
+
+- [Markdown](https://pedicerto.example/aipagedata.md)
+- [JSON](https://pedicerto.example/aipagedata.json)
+
+AIPageData by Diego Vellasco (VellascoCode) https://github.com/VellascoCode/aipagedata

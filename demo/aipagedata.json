@@ -1,0 +1,28 @@
+{
+  "version": "0.1.0",
+  "credit": "AIPageData by Diego Vellasco (VellascoCode) https://github.com/VellascoCode/aipagedata",
+  "name": "PediCerto",
+  "language": "pt-BR",
+  "origin": "https://pedicerto.example",
+  "reviewed": "2026-12-30",
+  "topics": [
+    {
+      "id": "catalogo",
+      "question": "Como faço um pedido?",
+      "answer": "Escolha uma loja, adicione itens ao carrinho e confira as opções disponíveis antes de finalizar.",
+      "source": "/"
+    },
+    {
+      "id": "entrega",
+      "question": "Posso retirar o pedido?",
+      "answer": "A retirada depende da loja. Confira as modalidades oferecidas ao finalizar o pedido.",
+      "source": "/"
+    },
+    {
+      "id": "representantes",
+      "question": "Onde consulto o programa de representantes?",
+      "answer": "Acesse a página Ser representante para consultar as etapas de candidatura.",
+      "source": "/ser-representante"
+    }
+  ]
+}
