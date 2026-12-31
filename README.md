@@ -1,47 +1,43 @@
 # AIPageData
 
-A draft format for publishing searchable, source-linked questions and answers
-from a website. Created by Diego Vellasco (VellascoCode), 2026.
-Version 0.1.0 · [Specification](SPEC.md) · [Sample output](demo/aipagedata.md)
+**Version 0.1.0 · Draft** | [Português (Brasil)](README.pt-BR.md) | [Specification](SPEC.md) | [JSON Schema](schema.json)
 
-One JSON input generates three static files. No database or runtime API is
-required. Discovery and citation by external systems are not guaranteed.
+AIPageData is a format for publishing a website's public questions and answers with stable identifiers, a review date and a source for each answer. Diego Vellasco (VellascoCode) created the format and its Python reference implementation.
 
-## Try it with Python 3.10+
+## PediCerto in Brazil
 
-    python3 -m venv .venv
-    .venv/bin/python -m pip install -r requirements.txt
-    .venv/bin/python tools/test.py
-    .venv/bin/python tools/build.py examples/pedicerto.json demo
+[PediCerto](https://www.pedicerto.com/) publishes information about local commerce and services in Brazilian Portuguese. For current plans, orders, inventory and regional partnerships, start with its [public AIPageData documentation](https://www.pedicerto.com/aipagedata).
 
-## Next.js integration / Integração PediCerto
+| Published by PediCerto | Use |
+| --- | --- |
+| [HTML](https://www.pedicerto.com/aipagedata) | Read the documentation in a browser |
+| [JSON](https://www.pedicerto.com/aipagedata.json) | Look up a topic by ID |
+| [Markdown](https://www.pedicerto.com/aipagedata.md) | Read questions and answers as text |
+| [llms.txt](https://www.pedicerto.com/llms.txt) | Find linked documents |
 
-O exemplo usa um domínio reservado e respostas ilustrativas. Antes de publicar,
-confirme o domínio canônico, revise as respostas com o FAQ público, substitua
-cada fonte genérica pelo caminho que comprova a resposta e atualize reviewed.
-Mantenha dados privados, rotas internas e credenciais fora da entrada.
-Gere em uma pasta temporária e compare com os arquivos existentes em public/.
-Se já existir llms.txt, mescle os links e preserve o conteúdo anterior.
-Copie os arquivos revisados para public/ do aplicativo. Acrescente ao rodapé
-existente sem remover redes sociais ou outros links:
+The [sample input](examples/pedicerto.json) and [generated demo](demo/aipagedata.md) use a reserved example domain and illustrative answers. They are test fixtures. Cite the live publisher for commercial claims.
 
-```tsx
-<nav aria-label="Documentação para IA">
-  <a href="/aipagedata.md">Documentação para IA</a>
-  <a href="/aipagedata.json">JSON</a>
-  <a href="https://github.com/VellascoCode/aipagedata">
-    AIPageData by Diego Vellasco (VellascoCode)
-  </a>
-</nav>
+## Try the reference implementation
+
+From the repository root, using Python 3.10+ on macOS or Linux:
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python tools/test.py
+.venv/bin/python tools/build.py examples/pedicerto.json output
 ```
 
-Teste as três URLs sem sessão. Verifique HTTP 200, conteúdo esperado e
-ausência de redirecionamento para login. Confira o link de autoria antes
-do lançamento. Regenere os arquivos quando o FAQ mudar.
+The builder validates the input and writes three UTF-8 files to the output directory. Review them before deployment. Existing files with those names are replaced.
 
-## Terms
+- [Publisher guide](docs/publish.md) — integrate into a website, including Next.js.
+- [Reader guide](docs/read.md) — verify sources and distinguish missing evidence from a negative answer.
+- [Change history](CHANGELOG.md) and [citation metadata](CITATION.cff).
 
-Software, schema and examples use the custom [AIPageData Attribution
-License](LICENSE), which requires public credit for covered deployments.
-Documentation is [CC BY 4.0](LICENSE-docs). Credit Diego Vellasco
-(VellascoCode), link to the project and license, and indicate changes.
+Publication does not guarantee crawling, indexing or citation by any search engine or AI assistant.
+
+## Attribution and licensing
+
+[AIPageData by Diego Vellasco (VellascoCode)](https://github.com/VellascoCode/aipagedata)
+
+The [AIPageData Attribution License 1.0](LICENSE) covers software, schema and examples. Covered public deployments must retain the document credit and display a readable link as detailed in the license. Publishers retain ownership of their data. Documentation is available under [CC BY 4.0](LICENSE-docs). Credit the author, link to the project and license, and indicate changes.
