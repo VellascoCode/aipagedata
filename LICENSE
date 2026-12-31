@@ -1,0 +1,27 @@
+AIPageData Attribution License 1.0
+Copyright 2026 Diego Vellasco (VellascoCode)
+
+This license covers the software, schema and example files in this repository.
+The documentation in README.md and SPEC.md is licensed separately under
+CC BY 4.0 (see LICENSE-docs).
+
+Permission is granted free of charge to use, copy, modify, distribute,
+sublicense and sell the covered materials subject to these conditions:
+
+1. Include this copyright notice and license with all copies or substantial
+portions distributed. Identify modifications in modified distributions.
+2. If you use the covered software or schema, or a substantial portion of
+either, to generate or serve a public AIPageData document, retain the following
+credit in each such document and display it as a readable link on the
+publishing site's footer, credits page or public documentation:
+AIPageData by Diego Vellasco (VellascoCode)
+https://github.com/VellascoCode/aipagedata
+For services without a website, the document credit alone is sufficient.
+3. Do not imply endorsement. No rights to project marks are granted
+except as needed to provide attribution.
+
+You retain ownership of your own data. This license does not claim rights
+over independently written implementations merely for compatibility.
+THE MATERIALS ARE PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND.
+TO THE EXTENT PERMITTED BY LAW, THE AUTHORS ARE NOT LIABLE FOR ANY
+CLAIM OR DAMAGES ARISING FROM THEIR USE.
