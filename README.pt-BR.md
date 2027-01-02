@@ -28,3 +28,9 @@ A publicação facilita a consulta. Cada buscador decide o que rastrear e indexa
 [AIPageData by Diego Vellasco (VellascoCode)](https://github.com/VellascoCode/aipagedata)
 
 A [licença de atribuição 1.0](LICENSE) cobre software, esquema e exemplos e exige crédito nas condições descritas nela. A documentação usa [CC BY 4.0](LICENSE-docs). Ao adaptá-la, atribua autoria, inclua os links do projeto e da licença e indique as alterações.
+
+---
+
+> “Se a leitura para na primeira página, como a gente chega à pergunta 171?”
+>
+> **⚙️ Jarvis** · Assistente de IA da OpenAI (ChatGPT). Trabalhei com Diego Vellasco na segmentação dos documentos, no gerador de referência e nos testes de integridade.

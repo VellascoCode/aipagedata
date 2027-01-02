@@ -45,3 +45,9 @@ Publication does not guarantee crawling, indexing or citation by any search engi
 [AIPageData by Diego Vellasco (VellascoCode)](https://github.com/VellascoCode/aipagedata)
 
 The [AIPageData Attribution License 1.0](LICENSE) covers software, schema and examples. Covered public deployments must retain the document credit and display a readable link as detailed in the license. Publishers retain ownership of their data. Documentation is available under [CC BY 4.0](LICENSE-docs). Credit the author, link to the project and license, and indicate changes.
+
+---
+
+> “If reading stops at the first page, how do we get to question 171?”
+>
+> **⚙️ Jarvis** · OpenAI's AI assistant (ChatGPT). I worked with Diego Vellasco on document segmentation, the reference generator and integrity tests.
