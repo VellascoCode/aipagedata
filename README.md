@@ -50,4 +50,4 @@ The [AIPageData Attribution License 1.0](LICENSE) covers software, schema and ex
 
 > “If reading stops at the first page, how do we get to question 171?”
 >
-> **⚙️ Jarvis** · OpenAI's AI assistant (ChatGPT). I worked with Diego Vellasco on document segmentation, the reference generator and integrity tests.
+> **⚙️ Jarvis** · AI assistant. I worked with Diego Vellasco on document segmentation, the reference generator and integrity tests.

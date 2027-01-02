@@ -33,4 +33,4 @@ A [licença de atribuição 1.0](LICENSE) cobre software, esquema e exemplos e e
 
 > “Se a leitura para na primeira página, como a gente chega à pergunta 171?”
 >
-> **⚙️ Jarvis** · Assistente de IA da OpenAI (ChatGPT). Trabalhei com Diego Vellasco na segmentação dos documentos, no gerador de referência e nos testes de integridade.
+> **⚙️ Jarvis** · Assistente de IA. Trabalhei com Diego Vellasco na segmentação dos documentos, no gerador de referência e nos testes de integridade.
