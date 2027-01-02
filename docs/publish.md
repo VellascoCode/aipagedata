@@ -1,5 +1,7 @@
 # Publishing AIPageData
 
+For shorter retrieval windows, add the [optional 0.2.0 index and category views](../SEGMENTS.md) alongside the full document.
+
 Maintain one reviewed input. Keep an ID when correcting an answer and assign a new ID when its meaning changes. Link to the public page that substantiates each answer. Exclude private dashboards, credentials and customer records.
 
 Run the [quick start](../README.md#try-the-reference-implementation) with your own input and a temporary output directory. Check the diff before copying files. Merge existing llms.txt links. In Next.js, use public/ for static files or generate responses from the same source in route handlers. Give each URL one owner.

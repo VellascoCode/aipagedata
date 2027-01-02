@@ -1,5 +1,9 @@
 # AIPageData em português
 
+**[Rascunho 0.2.0 — leitura por assunto](SEGMENTS.md)** · [Esquema do índice](index.schema.json) · [Exemplo](demo/index.json)
+
+O índice opcional dá acesso a categorias paginadas e a um resumo. Cada parte e o documento completo preservam o formato 0.1.0.
+
 [English](README.md) · [Especificação 0.1.0 em rascunho](SPEC.md) · [Esquema JSON](schema.json)
 
 Diego Vellasco (VellascoCode) criou o AIPageData para sites publicarem perguntas e respostas com identificadores estáveis, data de revisão e uma fonte pública para cada resposta.

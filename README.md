@@ -1,6 +1,10 @@
 # AIPageData
 
-**Version 0.1.0 · Draft** | [Português (Brasil)](README.pt-BR.md) | [Specification](SPEC.md) | [JSON Schema](schema.json)
+**[0.2.0 Draft — segmented discovery](SEGMENTS.md)** · [Index schema](index.schema.json) · [Example](demo/index.json)
+
+The optional index links small category views and a concise summary. Full documents and individual parts keep the 0.1.0 contract.
+
+**Full document 0.1.0 · Draft** | [Português (Brasil)](README.pt-BR.md) | [Specification](SPEC.md) | [JSON Schema](schema.json)
 
 AIPageData is a format for publishing a website's public questions and answers with stable identifiers, a review date and a source for each answer. Diego Vellasco (VellascoCode) created the format and its Python reference implementation.
 

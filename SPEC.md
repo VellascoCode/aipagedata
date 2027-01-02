@@ -1,5 +1,7 @@
 # AIPageData 0.1.0 — draft
 
+See the optional [0.2.0 segmented discovery extension](SEGMENTS.md). This document remains the 0.1.0 payload contract.
+
 Publish UTF-8 JSON at /aipagedata.json using [schema.json](schema.json).
 The JSON is authoritative for the companion files. Serve it as application/json.
 Use a lowercase HTTPS origin without a path, a language code such as pt-BR,

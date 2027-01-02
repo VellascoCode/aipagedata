@@ -1,6 +1,10 @@
 # AIPageData change history
 
-## Unreleased
+## 0.2.0 draft — 2027-01-02
+
+- Added optional segmented discovery, a strict index schema, static generator and round-trip tests. Existing 0.1.0 payloads remain compatible.
+
+## Documentation updates
 
 - Documented the live PediCerto implementation separately from the demo.
 - Added Brazilian Portuguese documentation, publisher and reader guides, a minimal example and citation metadata.
